@@ -6,7 +6,7 @@
     "entrypoint": "app"
   },
   "python": {
-    "version": "3.12.0",
+    "version": "3.12.11",
     "package_manager": {
       "name": "pip",
       "version": "25.2",
@@ -15,12 +15,12 @@
   },
   "environment": {
     "python": {
-      "requires": ">= 3.12.0"
+      "requires": "~= 3.12.0"
     }
   },
   "files": {
     "requirements.txt": {
-      "checksum": "21c559b24d9953e66f688e93664f9938"
+      "checksum": "8e2f7ab09e7e41f68fb6cb950f31fa67"
     },
     ".gitignore": {
       "checksum": "d4e806f0c77c1a22cb54b461ad0b6849"
@@ -29,13 +29,16 @@
       "checksum": "956429936e4ce2a9d9f280e36ce19fec"
     },
     "app.py": {
-      "checksum": "eaae7c237f782057e9db03a28a894c66"
+      "checksum": "f3cf6f50e5f1709fa1e594bc772b7f44"
+    },
+    "data/uber.csv": {
+      "checksum": "edff21623eb8d795e81ae562f8c82cc5"
     },
     "pyproject.toml": {
-      "checksum": "7da078c25f0f9a17359239814555e3ac"
+      "checksum": "ca25d72a2f46f85d59714b9e02b7077b"
     },
     "uv.lock": {
-      "checksum": "e4ebc26dabc5b0e9415c535577bd08c8"
+      "checksum": "63f065b404ca3594cead1f9871c08217"
     }
   }
 }
