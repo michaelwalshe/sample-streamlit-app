@@ -6,7 +6,7 @@
     "entrypoint": "app"
   },
   "python": {
-    "version": "3.12.11",
+    "version": "3.13.11",
     "package_manager": {
       "name": "pip",
       "version": "25.2",
@@ -15,7 +15,7 @@
   },
   "environment": {
     "python": {
-      "requires": "~= 3.12.0"
+      "requires": "~= 3.13.11"
     }
   },
   "files": {
