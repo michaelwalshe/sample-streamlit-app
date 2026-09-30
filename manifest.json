@@ -20,7 +20,7 @@
   },
   "files": {
     "requirements.txt.lock": {
-      "checksum": "d5baa341a7fd78bcadc9a72b233df5e2"
+      "checksum": "a8e040dc4dd64202e9ae4b700870fc6f"
     },
     ".gitignore": {
       "checksum": "d4e806f0c77c1a22cb54b461ad0b6849"
@@ -35,10 +35,10 @@
       "checksum": "edff21623eb8d795e81ae562f8c82cc5"
     },
     "pyproject.toml": {
-      "checksum": "b6b6bc937c5c6739428b933c5217d4d0"
+      "checksum": "dc8d7bf5704d138d40c7ad458b1e9696"
     },
     "uv.lock": {
-      "checksum": "6b7f93b83212498a7437872395711c45"
+      "checksum": "c6640607c55b55d99c7b47cc8ccb8dce"
     }
   }
 }
