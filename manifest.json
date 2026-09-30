@@ -6,21 +6,21 @@
     "entrypoint": "app"
   },
   "python": {
-    "version": "3.13.11",
+    "version": "3.12.11",
     "package_manager": {
-      "name": "pip",
-      "version": "25.2",
-      "package_file": "requirements.txt"
+      "name": "uv",
+      "version": "26.1.1",
+      "package_file": "requirements.txt.lock"
     }
   },
   "environment": {
     "python": {
-      "requires": "~= 3.13.11"
+      "requires": "~= 3.12.0"
     }
   },
   "files": {
-    "requirements.txt": {
-      "checksum": "adae3b5853910f8f2af0018792058a5c"
+    "requirements.txt.lock": {
+      "checksum": "bbe533060ad184a8c50f8fa946642aa7"
     },
     ".gitignore": {
       "checksum": "d4e806f0c77c1a22cb54b461ad0b6849"
@@ -37,8 +37,11 @@
     "pyproject.toml": {
       "checksum": "ca25d72a2f46f85d59714b9e02b7077b"
     },
+    "requirements.txt": {
+      "checksum": "75e2df99b3532e9e9a969295ad3170bf"
+    },
     "uv.lock": {
-      "checksum": "63f065b404ca3594cead1f9871c08217"
+      "checksum": "82d9a6556b68cf0f73b0816476c5f5e2"
     }
   }
 }
